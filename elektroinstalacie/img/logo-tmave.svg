@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 72" width="380" height="72" role="img" aria-labelledby="logoDarkTitle logoDarkDesc">
+  <title id="logoDarkTitle">ORAVA ELEKTRO – Presný Obvod (tmavá verzia)</title>
+  <desc id="logoDarkDesc">Inverzné logo elektroinštalácií na Hornej Orave so symbolom modulárneho ističa v tvare písmena E na tmavé pozadie.</desc>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&amp;family=Space+Grotesk:wght@700&amp;display=swap');
+      .brand-title {
+        font-family: 'Space Grotesk', 'Segoe UI', Arial, sans-serif;
+        font-weight: 700;
+        font-size: 27px;
+        letter-spacing: -0.5px;
+      }
+      .brand-sub {
+        font-family: 'JetBrains Mono', 'Consolas', monospace;
+        font-weight: 600;
+        font-size: 10.5px;
+        letter-spacing: 0.6px;
+      }
+    </style>
+  </defs>
+
+  <!-- Symbol: Presný Obvod (inverzná verzia na tmavé pozadie) -->
+  <g transform="translate(8, 8)">
+    <rect x="4" y="4" width="48" height="48" rx="4" fill="none" stroke="#FFFFFF" stroke-width="3.2"/>
+    <path d="M15 15H41V21.5H22.5V25.2H37.5V30.8H22.5V34.5H41V41H15V15Z" fill="#FFFFFF"/>
+    <path d="M27 25.2H39.5L35.8 30.8H27V25.2Z" fill="#FACC15"/>
+    <rect x="39" y="15" width="3.8" height="6.5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Logotyp -->
+  <text x="78" y="37" class="brand-title" fill="#FFFFFF">ORAVA ELEKTRO</text>
+  <text x="79" y="54" class="brand-sub" fill="#CBD5E1">ELEKTROINŠTALÁCIE • REVÍZIE • 230/400V</text>
+</svg>
